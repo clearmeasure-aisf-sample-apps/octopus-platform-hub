@@ -325,3 +325,7 @@ Plan phase 1, then phase 3 for the policies; phase 2 (the spike) comes before an
    **Answer:** an allowed result with a reason logs "Compliant with policy \"...\" (<reason>)" at Info level: no warning. A violation in warn mode logs a Warning with the reason, and the task ends Success with warnings.
 7. Whether Octopus accepts the Git-authored `cmdemo-process-template.ocl` as it is (name, icon, Teams parameter), and the spike
    items 2 (an exact version as mask) and 5 (its manual intervention answered through `/interruptions`).
+
+## Commit authorship
+
+Copyright law requires a human author, so commit authorship records the person who made the commit. Install the hooks with `pre-commit install`.
